@@ -1,0 +1,14 @@
+data.json
+build/
+cmake-build-*/
+*.exe
+*.out
+*.o
+franchise-bot
+config.json
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

@@ -1,14 +1,5 @@
 data.json
-build/
-cmake-build-*/
-*.exe
-*.out
-*.o
-franchise-bot
+__pycache__/
+*.pyc
+.env
 config.json
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
